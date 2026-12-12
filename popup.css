@@ -1,0 +1,189 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #111827;
+  color: #f3f4f6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 360px;
+  margin: 0;
+  background: #111827;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.popup {
+  padding: 18px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #293548;
+}
+
+.logo {
+  width: 38px;
+  height: 38px;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.subtitle {
+  margin-top: 3px;
+  color: #9ca3af;
+  font-size: 11px;
+}
+
+.settings {
+  margin-top: 6px;
+}
+
+.setting-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 67px;
+  border-bottom: 1px solid #293548;
+  cursor: pointer;
+}
+
+.setting-copy {
+  display: grid;
+  gap: 4px;
+}
+
+.setting-title {
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.setting-description {
+  max-width: 250px;
+  color: #9ca3af;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.settings-status {
+  min-height: 0;
+  color: #fca5a5;
+  font-size: 11px;
+}
+
+.settings-status:not(:empty) {
+  min-height: 15px;
+  margin-top: 8px;
+}
+
+.switch {
+  position: relative;
+  flex: 0 0 auto;
+  width: 38px;
+  height: 22px;
+  margin: 0;
+  appearance: none;
+  border: 1px solid #596579;
+  border-radius: 999px;
+  background: #374151;
+  cursor: pointer;
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+
+.switch::before {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #f9fafb;
+  content: "";
+  transition: transform 120ms ease;
+}
+
+.switch:checked {
+  border-color: #34d399;
+  background: #059669;
+}
+
+.switch:checked::before {
+  transform: translateX(16px);
+}
+
+.switch:focus-visible,
+button:focus-visible {
+  outline: 2px solid #7dd3fc;
+  outline-offset: 3px;
+}
+
+.channel-section {
+  padding-top: 16px;
+}
+
+h2 {
+  color: #d1d5db;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.channel-status {
+  margin-top: 8px;
+  color: #9ca3af;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.channel-action {
+  width: 100%;
+  margin-top: 10px;
+  padding: 9px 10px;
+  border: 1px solid #34d399;
+  border-radius: 8px;
+  background: #064e3b;
+  color: #d1fae5;
+  font-size: 12px;
+  font-weight: 650;
+  text-align: left;
+  cursor: pointer;
+}
+
+.channel-action:hover:not(:disabled) {
+  background: #065f46;
+}
+
+.channel-action:disabled {
+  border-color: #374151;
+  background: #1f2937;
+  color: #6b7280;
+  cursor: not-allowed;
+}
+
+.footer-note {
+  margin-top: 15px;
+  color: #6b7280;
+  font-size: 10px;
+}

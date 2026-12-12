@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Auto Playback</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup">
+      <header class="header">
+        <img class="logo" src="icons/autoplay-32.png" alt="">
+        <div>
+          <h1>Auto Playback</h1>
+          <p class="subtitle">Playback on your terms.</p>
+        </div>
+      </header>
+
+      <section class="settings" aria-label="Playback settings">
+        <label class="setting-row" for="enabled">
+          <span class="setting-copy">
+            <span class="setting-title">Auto Playback</span>
+            <span class="setting-description">Pause eligible videos when you leave them.</span>
+          </span>
+          <input id="enabled" class="switch" type="checkbox">
+        </label>
+      </section>
+      <p id="settings-status" class="settings-status" role="status" aria-live="polite"></p>
+
+      <section class="channel-section" aria-labelledby="channel-heading">
+        <h2 id="channel-heading">Background channel</h2>
+        <p id="channel-status" class="channel-status" aria-live="polite">
+          Checking the current YouTube channel…
+        </p>
+        <button id="channel-action" class="channel-action" type="button" disabled>
+          Always play this channel
+        </button>
+      </section>
+      <p class="footer-note">Music videos and Picture-in-Picture are never paused.</p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
