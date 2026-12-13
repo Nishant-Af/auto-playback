@@ -115,7 +115,19 @@ Dates below are documentation dates. Original report dates were not recorded. So
 - **Not tested:** All behaviors not named above, including `- Topic` channel detection, saved-channel removal, SPA navigation, multiple tabs, live streams, ads, miniplayer, settings changes, and error handling. These results are user-reported and were not independently reproduced during this documentation update.
 - **Status:** Listed checks passed; other scenarios not tested
 
-No confirmed exploitable security vulnerability was identified by this static review. This is not a penetration test or a certification; the real-Chrome checks in SEC-003 cover only the listed playback behaviors and do not validate security. Details of any unconfirmed or unfixed security flaw must not be added to public documentation.
+### SEC-004 — Personal email in local Git history
+
+- **Date:** 2026-12-13
+- **Type:** Privacy
+- **Severity:** Medium
+- **Description:** A local pre-publication scan found a personal email address in commit author and committer metadata in the reachable Git history. The address is intentionally not repeated here.
+- **How found:** Read-only scan of all locally reachable commit identities and file objects. No Git remote was configured, so remote history was not checked.
+- **Root cause:** Commits were created using a Git identity containing a personal email address.
+- **Fix:** No history was rewritten. Review the affected commit metadata and decide whether to update the identity or rewrite history before publishing; rewriting published history can disrupt collaborators.
+- **How verified:** The local scan covered 11 reachable commits and 19 reachable file objects. It found one non-noreply author/committer email identity and no matches for the scanned secret/token/private-key patterns or local user-path patterns in file contents. This scan does not establish that the remote history is clean.
+- **Status:** Needs review before publication
+
+No confirmed exploitable security vulnerability was identified by the static review. This is not a penetration test or a certification; the real-Chrome checks in SEC-003 cover only the listed playback behaviors and do not validate security. SEC-004 records a separate privacy issue in commit metadata. Details of any unconfirmed or unfixed security flaw must not be added to public documentation.
 
 ## Security and bug process
 

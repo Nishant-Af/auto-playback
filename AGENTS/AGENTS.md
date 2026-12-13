@@ -84,7 +84,7 @@ Pause ownership exists in the content script's page lifetime; it is not persiste
 
 The MAIN-world bridge calls YouTube's `movie_player.getPlayerResponse()` and sends a JSON string containing `videoId`, `channelId`, `channelName`, and `category` in a `CustomEvent`. It republishes when requested and on `yt-page-data-updated`, `yt-navigate-finish`, `yt-player-updated`, and video metadata events. When the current URL exposes a video ID, the isolated script accepts metadata only when its video ID agrees with that URL.
 
-A video is treated as music if the category is `Music` (case-insensitive) or the channel name ends in `- Topic` (case-insensitive). The decision is made at departure. This depends on YouTube's page API and is best-effort; live YouTube behavior has not been verified in this environment.
+A video is treated as music if the category is `Music` (case-insensitive) or the channel name ends in `- Topic` (case-insensitive). The decision is made at departure. The user reports that Music-category playback keeps playing in their real Chrome check. `- Topic` detection and behavior for other YouTube metadata remain untested in Chrome; detection depends on YouTube's page API and is best-effort.
 
 ### Saved channels
 
@@ -125,7 +125,7 @@ No packages need to be installed. Run current automated tests from the project r
 node --test tests/simplified.test.js
 ```
 
-These are mocked tests, not real Chrome/YouTube integration tests. See `README.md` for the detailed test matrix and untested cases.
+These are mocked tests, not real Chrome/YouTube integration tests. The user reports passing real Chrome checks for tab switching, Alt+Tab, minimizing Chrome, respecting a manual pause, Music playback, saved-channel persistence after restarting Chrome, Shorts, and Picture-in-Picture. See `README.md` for the full list and the scenarios that remain untested. These user-reported checks have not been independently repeated in this review.
 
 To regenerate PNG icons after changing the SVG:
 
@@ -140,7 +140,7 @@ python scripts/export_icons.py
 - Confirm the current URL is under `www.youtube.com`, settings are enabled, and YouTube has exposed player/channel metadata.
 - If playback does not resume, Chrome may reject scripted playback; use the YouTube play control and inspect the console.
 - Compare behavior across a normal watch page, a Short, a music-category video, a `- Topic` channel, and PiP.
-- No real-browser or live YouTube validation is claimed by the local mock suite.
+- The local mock suite does not validate real-browser behavior. Real Chrome claims are limited to the user-reported checks listed in `README.md`; other scenarios remain untested.
 
 ## Change rules for developers and agents
 
