@@ -40,6 +40,10 @@ Youtube Playback/             # Main project folder
 └── LICENSE                   # Project usage terms
 ```
 
+<div align="center">
+  <img src="icons/screenshot-1280x800.png" alt="Auto Playback screenshot" width="800">
+</div>
+
 ## Key features
 
 | Done | Feature | What it does |
