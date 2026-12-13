@@ -66,6 +66,10 @@ Youtube Playback/             # Main project folder
    cd auto-playback
    ```
 
+   📦 **Don't want to use Git?** [⬇️ Click here to download Auto Playback v1.0.0](https://github.com/Nishant-Af/auto-playback/releases/download/v1.0.0/auto-playback-store-1.0.0.zip)
+
+   🗂️ Unzip the downloaded file, then follow the steps below and choose the unzipped folder.
+
 2. Open Chrome and enter `chrome://extensions` in the address bar.
 3. Turn on **Developer mode** using the switch near the top-right of the page.
 4. Select **Load unpacked**.
