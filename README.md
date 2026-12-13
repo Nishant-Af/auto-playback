@@ -58,8 +58,8 @@ Youtube Playback/             # Main project folder
 1. Clone the repository and move into its folder. Replace the placeholders with the repository URL and folder name:
 
    ```sh
-   git clone <repository-url>
-   cd <repository-folder>
+   git clone https://github.com/Nishant-Af/auto-playback.git
+   cd auto-playback
    ```
 
 2. Open Chrome and enter `chrome://extensions` in the address bar.
