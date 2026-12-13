@@ -79,6 +79,24 @@ Auto Playback requires Chrome 111 or newer.
 - To keep a channel playing, open one of its videos and select **Always play this channel** in the popup.
 - To undo that choice, select **Remove this channel**.
 
+<!-- ## Test results
+
+The following checks were reported as passed in real Chrome:
+
+| Check | Result |
+|---|---|
+| Switching tabs pauses the video; returning resumes it | ✅ Passed |
+| Switching to another app with Alt+Tab pauses the video; returning resumes it | ✅ Passed |
+| Minimizing Chrome pauses the video | ✅ Passed |
+| A video paused manually stays paused | ✅ Passed |
+| Music keeps playing when you leave | ✅ Passed |
+| A saved channel is remembered after restarting Chrome | ✅ Passed |
+| YouTube Shorts pause and resume | ✅ Passed |
+| Picture-in-Picture keeps playing | ✅ Passed |
+| `- Topic` channel detection, saved-channel removal, SPA navigation, multiple tabs, live streams, ads, miniplayer, settings changes, and error handling | Not tested |
+
+All other scenarios are not tested. -->
+
 ## Permissions and limits
 
 Auto Playback needs permission to:
