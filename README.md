@@ -59,7 +59,7 @@ Youtube Playback/             # Main project folder
 
 ## Installation and setup
 
-1. Clone the repository and move into its folder. Replace the placeholders with the repository URL and folder name:
+1. Clone the repository and follow the instructinos:-
 
    ```sh
    git clone https://github.com/Nishant-Af/auto-playback.git
